@@ -1,3 +1,5 @@
+<img width="1094" height="609" alt="WhatsApp Image 2026-09-17 at 11 27 42 PM" src="https://github.com/user-attachments/assets/36457e28-6a7e-46f7-ae98-b56607c91de0" />
+
 # Paladin of the North
 
 > ⚠️ **This project is currently under active development by [Shammas Satti](https://github.com/Shammas-satti-00)**
