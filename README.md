@@ -2,7 +2,7 @@
 
 # Paladin of the North
 
-> ⚠️ **This project is currently under active development by [Shammas Satti](https://github.com/Shammas-satti-00)**
+> ⚠️ **⚠️ Active Prototype — This project is in ongoing development. Core systems (environment, combat, movement) are playable, with more content and polish being added over time.**
 
 ---
 
